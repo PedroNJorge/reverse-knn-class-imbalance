@@ -3,6 +3,7 @@ import numpy as np
 from distance import euclidean
 from base import BaseEstimator
 
+
 class KNNBase(BaseEstimator):
     def __init__(self, k=5, distance_func=euclidean):
         """Base class for Nearest neighbors classifier and regressor.
@@ -52,5 +53,8 @@ class KNNClassifier(KNNBase):
 
     def aggregate(self, neighbors_targets):
         """Return the most common target label."""
-        most_common_label = Counter(neighbors_targets).most_common(1)[0][0]
-        return most_common_label
+        counter = Counter(neighbors_targets)
+        max_freq = max(counter.values())
+
+        # Get all labels with that frequency and return the smallest
+        return min(label for label, freq in counter.items() if freq == max_freq)

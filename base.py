@@ -1,5 +1,6 @@
 import numpy as np
 
+
 class BaseEstimator:
     y_required = True
     fit_required = True
