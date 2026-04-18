@@ -1,6 +1,6 @@
 from collections import Counter
 import numpy as np
-from distance import euclidean
+from distances import euclidean
 from base import BaseEstimator
 
 
