@@ -1,7 +1,7 @@
 from collections import Counter
 import numpy as np
-from distances import euclidean
-from base import BaseEstimator
+from phase1.distances import euclidean
+from phase1.base import BaseEstimator
 
 
 class KNNBase(BaseEstimator):
