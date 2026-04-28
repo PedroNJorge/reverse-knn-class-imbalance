@@ -1,0 +1,6 @@
+Bom trabalho, implementação impecável.
+Quanto à metodologia, revela cuidado.
+A utilização de medidas estatísticas para interpretação dos dados 
+foi talvez um pouco exagerada, e esse espaço poderia ter sido
+utilizado para discutir outros aspetos interessantes, nomeadamente
+o custo amortizado que é relevante para o RSA.
